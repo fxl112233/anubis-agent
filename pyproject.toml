@@ -1,0 +1,56 @@
+[project]
+name = "anubis-agent"
+version = "0.1.0"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.3",
+    "langchain-openai>=1.1.7",
+    "langchain-deepseek>=1.0.1",
+    "openai>=1.0.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.0.0",
+    "langchain-mcp-adapters>=0.1.0",
+    "rich>=13.0.0",
+    "prompt_toolkit>=3.0.0",
+    "textual>=0.40.0",
+    "ddgs>=9.0.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+anubis = "anubis.backend.app.cli.main:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["anubis*"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.4",
+]
+docker = [
+    "agent-sandbox>=0.0.19",
+]
+anthropic = [
+    "langchain-anthropic>=0.3.0",
+]
+gemini = [
+    "langchain-google-genai>=2.0.0",
+]
+ollama = [
+    "langchain-ollama>=0.3.0",
+]
+providers = [
+    "langchain-anthropic>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-ollama>=0.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.4.4",
+]
