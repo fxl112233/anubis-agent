@@ -163,4 +163,8 @@ pytest anubis/backend/tests/v1/integration
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT License — 随意使用、修改、商用，保留 License 声明即可。
+
+如果这个项目对你有帮助，欢迎点个 ⭐ [Star](https://github.com/fxl112233/anubis-agent)！
+
+有问题欢迎提 [Issue](https://github.com/fxl112233/anubis-agent/issues)
